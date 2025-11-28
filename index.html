@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ro7eeeee</title>
+     <style>
+        body{
+    background:url(./image/تنزيل.jpg);
+}
+header{
+    position: relative;
+    height: 100vh;
+}
+button{
+    background: url(./image/تنزيل\ \(4\).jpg);
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    height: 170px;
+    color: rgb(255, 0, 0);
+    width: 180px;
+    opacity: 0.9;
+    border-radius: 50% 1% 50% 0;
+    border: none;
+    font-size: x-large;
+}
+p{
+    color: rgb(0 15 255);
+    position: absolute;
+    top: 30%;
+    left: 38%;
+    font-size: xx-large;
+}
+     </style>
+</head>
+<body>
+    <header>
+    <div id="bb"></div>
+    <button onclick="showText()" >دوسي هنا</button>
+    <p id="result"></p>
+    </header>
+    <script>
+        function showText(){
+            let namee=prompt("enter your name ")
+            document.getElementById("result").textContent=`I love ${namee} `
+        }
+    </script>
+</body>
+</html>
